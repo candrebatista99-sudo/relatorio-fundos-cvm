@@ -1,0 +1,28 @@
+# Configuração do relatório de fundos
+# CNPJ da classe, só números, entre aspas.
+
+periodo:
+  inicio: "2024-12"   # 24 meses de histórico
+  fim: "2026-11"
+
+fundos:
+  - nome: Equitas Selection
+    cnpj: "12004203000135"
+  - nome: Opportunity Lógica II
+    cnpj: "00185259000154"
+  - nome: Itaú Ações Asgard
+    cnpj: "35492361000187"
+  - nome: Itaú Ações Dunamis
+    cnpj: "24571992000175"
+  - nome: MAAM Ações
+    cnpj: "15350702000172"
+  - nome: 3G Radar 60
+    cnpj: "41153205000194"
+  - nome: Inter Dividendos
+    cnpj: "42691990000100"
+  - nome: BB Ações Dividendos
+    cnpj: "05100191000187"
+  - nome: Safra Multidividendos PB
+    cnpj: "02097252000106"
+  - nome: BTG Pactual Andrômeda
+    cnpj: "40428039000129"
