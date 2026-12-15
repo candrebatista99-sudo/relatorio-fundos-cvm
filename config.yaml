@@ -26,3 +26,9 @@ fundos:
     cnpj: "02097252000106"
   - nome: BTG Pactual Andrômeda
     cnpj: "40428039000129"
+
+
+ajustes:
+  - fundo: BTG Pactual Andrômeda
+    data: "2025-04-07"
+    motivo: "salto de +159,6% na cota e no PL sem fluxo nem movimento de mercado"
